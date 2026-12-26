@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  'If I stand next to the kettle with my eyes closed until it clicks off, I tell myself that still counts as sleep.';
+  'Barefoot on the cold kitchen tiles, I keep my eyes shut until the kettle clicks off and tell myself that still counts as sleep.';
 
 const MAX_CHARS = 240;
 
@@ -33,7 +33,7 @@ function validate(line: string): void {
 
   // Mechanism pieces must all be present: the object, the sound that ends
   // the moment, the shut eyes, and the lie itself.
-  for (const piece of ['kettle', 'clicks off', 'eyes closed', 'counts as sleep']) {
+  for (const piece of ['Barefoot', 'cold kitchen tiles', 'eyes shut', 'kettle clicks off', 'counts as sleep']) {
     if (!line.includes(piece)) fail(`missing mechanism piece: ${piece}`);
   }
 
