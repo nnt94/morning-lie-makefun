@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  'Barefoot on the cold kitchen tiles, I keep my eyes shut until the kettle clicks off and tell myself that still counts as sleep.';
+  'Barefoot on the cold kitchen tiles, eyes shut until the kettle clicks off, I tell myself this still counts as sleep.';
 
 const MAX_CHARS = 240;
 
